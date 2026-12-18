@@ -1,0 +1,13 @@
+﻿SamAccountName;GivenName;Surname;DisplayName;Department;OU;Group;Title
+anhtuan;Anh;Tuan;Nguyen Anh Tuan;IT;IT;GG_IT_USERS;IT Support
+minhduc;Minh;Duc;Tran Minh Duc;IT;IT;GG_IT_USERS;System Administrator
+thanhha;Thanh;Ha;Le Thanh Ha;IT;IT;GG_IT_USERS;Network Technician
+thuyngan;Thuy;Ngan;Pham Thuy Ngan;KeToan;KeToan;GG_KeToan_USERS;Accountant
+quanghuy;Quang;Huy;Vo Quang Huy;KeToan;KeToan;GG_KeToan_USERS;Chief Accountant
+ngocmai;Ngoc;Mai;Bui Ngoc Mai;KeToan;KeToan;GG_KeToan_USERS;Accounting Clerk
+hoangnam;Hoang;Nam;Dang Hoang Nam;KinhDoanh;KinhDoanh;GG_KinhDoanh_USERS;Sales Executive
+baochau;Bao;Chau;Nguyen Bao Chau;KinhDoanh;KinhDoanh;GG_KinhDoanh_USERS;Sales Representative
+tuananh;Tuan;Anh;Do Tuan Anh;KinhDoanh;KinhDoanh;GG_KinhDoanh_USERS;Business Development
+phuonglinh;Phuong;Linh;Tran Phuong Linh;NhanSu;NhanSu;GG_NhanSu_USERS;HR Specialist
+kimngan;Kim;Ngan;Le Kim Ngan;NhanSu;NhanSu;GG_NhanSu_USERS;Recruitment Officer
+ducmanh;Duc;Manh;Pham Duc Manh;NhanSu;NhanSu;GG_NhanSu_USERS;HR Administrator
